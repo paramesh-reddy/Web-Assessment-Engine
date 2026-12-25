@@ -1,0 +1,6 @@
+{
+  "name": "SecOps Web Assessment Engine",
+  "description": "Defensive web application security assessment engine for evaluating headers, session cookies, authentication, role enforcement, caching, and diagnostic exposure on authorized local targets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
